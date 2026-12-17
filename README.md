@@ -120,7 +120,7 @@ Here are some of my projects showcasing my practical development experience.
 
 <div align="center">
 <a href="https://krishna4307.github.io/My-Updated-portfolio/">
-<img src="./assets/portfolio.webp" width="100%" alt="Personal Portfolio Website"/>
+<img src="./assets/portfolio.jpg" width="100%" alt="Personal Portfolio Website"/>
 </a>
 
 **Personal Portfolio | Developer Profile**
