@@ -28,6 +28,7 @@ const ramakrishna = {
     interests: [
         "Frontend Development",
         "Backend Development",
+        "Fullstack development",
         "Building Web Applications"
     ],
     technologies: {
@@ -36,6 +37,12 @@ const ramakrishna = {
         backend: ["Node.js", "Express.js"],
         database: ["MongoDB"]
     },
+
+    tools:{
+        AITools:["CHATgpt","Claude Code","Gemini AI", "Google Antigravity"],
+        versionControl:["git","github"]
+        
+    }
     goal: "Continuously learning and building real-world projects."
 };
 ```
@@ -108,7 +115,7 @@ const ramakrishna = {
 <div align="center">
 
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_PROJECT_REPOSITORY&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_PROJECT_REPOSITORY&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
