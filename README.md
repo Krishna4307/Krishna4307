@@ -110,19 +110,66 @@ const ramakrishna = {
 
 <!-- ================= PROJECTS ================= -->
 
-## <img src="https://img.shields.io/badge/FEATURED%20PROJECTS-00D4FF?style=flat-square" />
+## 🚀 FEATURED PROJECTS
 
-<div align="center">
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_PROJECT_REPOSITORY&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-> Replace the sample repository name with an actual project repository. Add more project cards as you publish your work.
+Here are some of my projects showcasing my practical development experience.
 
 ---
+
+### 01. Personal Portfolio Website
+
+<div align="center">
+<a href="https://krishna4307.github.io/My-Updated-portfolio/">
+<img src="./assets/portfolio.webp" width="100%" alt="Personal Portfolio Website"/>
+</a>
+
+**Personal Portfolio | Developer Profile**
+
+HTML • CSS • JavaScript
+
+<a href="https://krishna4307.github.io/My-Updated-portfolio/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</div>
+
+---
+
+### 02. TeaTime Café Website
+
+<div align="center">
+<a href="https://krishna4307.github.io/TeaTime-Cafe-Website-Designing-with-AI-/">
+<img src="./assets/teatime-cafe.webp" width="100%" alt="TeaTime Cafe Website"/>
+</a>
+
+**TeaTime Café | Restaurant Website**
+
+HTML • CSS • JavaScript
+
+<a href="https://krishna4307.github.io/TeaTime-Cafe-Website-Designing-with-AI-/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</div>
+
+---
+
+### 03. FakeStore API E-Commerce
+
+<div align="center">
+<a href="https://krishna4307.github.io/fakestore_API_react_project_deployement/">
+<img src="./assets/fakestore.webp" width="100%" alt="FakeStore API E-Commerce Project"/>
+</a>
+
+**FakeStore API | React E-Commerce Application**
+
+React • JavaScript • REST API
+
+<a href="https://krishna4307.github.io/fakestore_API_react_project_deployement/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</div>
+
+---
+
 
 <!-- ================= CONNECT ================= -->
 
