@@ -138,7 +138,7 @@ HTML • CSS • JavaScript
 
 <div align="center">
 <a href="https://krishna4307.github.io/TeaTime-Cafe-Website-Designing-with-AI-/">
-<img src="./assets/teatime-cafe.webp" width="100%" alt="TeaTime Cafe Website"/>
+<img src="./assets/teatimecafe.png" width="100%" alt="TeaTime Cafe Website"/>
 </a>
 
 **TeaTime Café | Restaurant Website**
@@ -156,7 +156,7 @@ HTML • CSS • JavaScript
 
 <div align="center">
 <a href="https://krishna4307.github.io/fakestore_API_react_project_deployement/">
-<img src="./assets/fakestore.webp" width="100%" alt="FakeStore API E-Commerce Project"/>
+<img src="./assets/fakestore.png" width="100%" alt="FakeStore API E-Commerce Project"/>
 </a>
 
 **FakeStore API | React E-Commerce Application**
